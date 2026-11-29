@@ -68,7 +68,7 @@ busca_averia.html           T8.13 Busca la avería          (vuelve a #animacion
 - Las dos animaciones, las figuras y los Word salen de guiones guardados en el proyecto «Materiales para instituto» (`claude/automatismos/T8/` y `claude/automatismos/T8_averias_estado.md`): **no se editan a mano los HTML**; se cambia el guion y se regeneran. La portada es la que dejó la sesión del Tema 7; `gen_index8.py` solo pone al día en ella lo del Tema 8.
 
 ## Pendiente en los guiones (28/11/2026)
-**Hecho para el Tema 7 (29/11/2026):** los guiones de `claude/automatismos/T7_conexionado/` ya llevan todo lo de esta lista y regeneran `motor_red.html` y `estrella_triangulo.html` idénticos a lo publicado. **Sigue pendiente para el Tema 8** (`claude/automatismos/T8/`).
+**Hecho para el Tema 7 y para el Tema 8 (29/11/2026):** los guiones de `claude/automatismos/T7_conexionado/` y de `claude/automatismos/T8/` ya llevan lo de esta lista (en el Tema 8: tira, «✓ vista» y texto de la corriente) y regeneran las páginas como están publicadas.
 
 El 28/11 se arreglaron **a mano** `motor_red.html`, `estrella_triangulo.html`, `averias_protecciones.html` y `busca_averia.html` para igualarlos con Automatismos (los guiones no estaban en el PC). **Antes de regenerar**, hay que llevar estos cambios a los guiones de `claude/automatismos/T7_conexionado/` y de `claude/automatismos/T8/`, o se pierden:
 - **Miga** (T7.7 y T7.12): `.crumbs{display:none}` pasa a `@media (max-width:620px){.crumbs{display:none}}` (antes no se veía ni en el ordenador).
