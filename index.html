@@ -173,6 +173,14 @@ details.grp summary:hover,details.grp summary:focus-visible{border-radius:5px}
   .folder:active,.ahora .acts a:active,.ahora .ruta a:active,.tema .chips a:active,.themebtn:active{transform:none;border-color:var(--green)}
   .ahora::before,.tema.hoy::before{animation:none}
 }
+/* ===== distribución (29/11/2026): las tarjetas, 4 columnas en el ordenador y 2 en el móvil (prueba solo en esta web) ===== */
+.cards2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cards2 a.card{flex-direction:column;align-items:flex-start;gap:10px;padding:14px}
+.cards2 .card h2{font-size:1.05rem;line-height:1.25}
+.cards2 .card p{font-size:.9rem;line-height:1.4}
+@media (min-width:1000px){main{max-width:1180px}.cards2{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:700px){.cards2{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:4px 8px 10px}
+  .cards2 a.card{padding:12px 10px}.cards2 .card h2{font-size:1rem}.cards2 .card p{font-size:.86rem}}
 </style>
 </head>
 <body>
