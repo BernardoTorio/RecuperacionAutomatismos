@@ -4,7 +4,7 @@ Web de clase para los alumnos de 1MB que **repiten** Automatismos. Es **el mismo
 
 Se publica con GitHub Pages desde la rama `main`, carpeta raíz: `https://bernardotorio.github.io/RecuperacionAutomatismos/` (repositorio `BernardoTorio/RecuperacionAutomatismos`).
 
-Todas las reglas de la web de Automatismos valen aquí (su `CLAUDE.md` manda): nombres de archivo que no cambian, animaciones en la raíz, pestañas `#inicio`, `#temas`, `#ejercicios` y `#animaciones`, criterios de dibujo, letra delante del número (T, P, E), «Qué está pasando» y «Para qué sirve» debajo del dibujo, corriente sutil, modo claro y oscuro, prueba en escritorio y en móvil (400 px). **Nunca se suben zips ni .docx.**
+Todas las reglas de la web de Automatismos valen aquí (su `CLAUDE.md` manda): nombres de archivo que no cambian, animaciones en la raíz, pestañas `#inicio`, `#tareas`, `#temas`, `#ejercicios` y `#animaciones`, criterios de dibujo, letra delante del número (T, P, E), «Qué está pasando» y «Para qué sirve» debajo del dibujo, corriente sutil, modo claro y oscuro, prueba en escritorio y en móvil (400 px). **Nunca se suben zips ni .docx.**
 
 ## Qué hay
 ```
@@ -16,6 +16,7 @@ ejercicios/                 T6_Ejercicios_Dimensionamiento_protecciones.pdf (Eje
                             T7_Ejercicios_Conexionado_motores_trifasicos_Automatismos.pdf (Ejercicios 2: 40 preguntas tipo test)
                             T8_Ejercicios_Resolucion_averias_Automatismos.pdf (Ejercicios 3: 15 ejercicios sueltos, 60 preguntas tipo test)
 practicas/                  P6_Automatismos.pdf (Práctica 6 · Arranque estrella-triángulo; sale como «chip» del Tema 7 y en #ejercicios)
+                            P4_Recuperacion_Automatismos.pdf (Práctica 4 de recuperación · Tarea 1; NO es la P4 de Automatismos)
 intensidad_calor.html … cuadro_motores.html    las seis animaciones del Tema 6, copiadas tal cual de Automatismos (vuelven a #ejercicios)
 caja_bornes.html            T7.2  La caja de bornes por dentro · animación isométrica  (vuelve a #animaciones)
 motor_red.html              T7.7  Estrella o triángulo: el motor y la red  (vuelve a #animaciones)
@@ -23,12 +24,21 @@ estrella_triangulo.html     T7.12 Arranque estrella-triángulo              (vue
 cuadro_estrella_triangulo.html  P6.3 El cuadro del estrella-triángulo · animación 3D  (vuelve a #animaciones)
 averias_protecciones.html   T8.12 ¿Qué protección salta?  (vuelve a #animaciones)
 busca_averia.html           T8.13 Busca la avería          (vuelve a #animaciones)
+realimentacion.html … puentes_inversion.html   las ocho animaciones de la Tarea 1 (T3.3, T3.5, T3.6, T3.7, T3.10, T5.2, T5.5, T5.9), copiadas de Automatismos y adaptadas (vuelven a #tareas)
 ```
 - **Renumeración del 27/11/2026** (lo decidió el profesor): el Tema 7 es ahora **Conexionado de motores trifásicos** y **Resolución de averías es el Tema 8** (sus ejercicios, Ejercicios 3). Ese mismo día pidió **renombrar los PDF de averías a `T8_…`** (todavía no había QR impresos) y cambiar el enfoque a «motor + red». Hecho todo: los PDF dicen «Tema 8» por dentro, el tema tiene un punto nuevo (8.2) y por eso las animaciones son **T8.12 y T8.13**. Los `.html` conservan su nombre (`averias_protecciones.html`, `busca_averia.html`).
 - **Sin fusibles** (lo pidió el profesor el 29/11/2026): ni el Tema 6 ni el Tema 8 hablan ya de fusibles. En el Tema 6 se quitó el punto 6.9 y se renumeró (la animación del cuadro es la **T6.10**; la T6.8 es «Dos formas de proteger un motor»); en el Tema 8 se quitaron los fusibles generales -F0 del cuadro (la general es -Q0) y la avería del cortocircuito en las entradas de -Q0, así que `averias_protecciones.html` tiene **13 averías** (`#1`…`#13`).
 - Lo del Tema 6 es **copia** de la web de Automatismos: si allí cambia algo, se copia aquí otra vez (no se edita aquí por separado).
 - Las soluciones de los ejercicios **no se publican aquí**: las de averías están en `C:\dev\originales\automatismos\ejercicios\T8_Soluciones_Resolucion_averias_Automatismos.docx`; las del Tema 7 y las de la Práctica 6, en la web provisional (`BernardoTorio/provisional`, sección `#t7`).
 - `bernardotorio.github.io` es el mismo sitio para todas las webs: la marca «✓ vista» de las animaciones del Tema 6 se comparte con la web de Automatismos (misma clave `visto:<archivo>`).
+
+## Tareas de recuperación (pestaña `#tareas`)
+- Pestaña **«Tareas»** (`#sec-tareas`) y, encima de las pestañas, el aviso amarillo «TAREAS DE RECUPERACIÓN» con las dos fechas, que lleva a `#tareas`. Cada tarea va en un recuadro `.tarea` con la fecha (`.fecha`), sus PDF y sus animaciones.
+- **Tarea 1 · Práctica 4** — entrega el **miércoles 16 de diciembre**: los esquemas **del 2 al 8** de la P4, **en papel**.
+- **Tarea 2 · Ejercicios 1 y 2** — entrega el **lunes 21 de diciembre**: los ejercicios **18, 19 y 20** de los Ejercicios 1 (Tema 6) y el **test** de los Ejercicios 2 (Tema 7), hecho.
+- **La P4 de Recuperación no es la de Automatismos** (lo dijo el profesor): `practicas/P4_Recuperacion_Automatismos.pdf` es su propia versión (4.1 bomba de riego, 4.2 paro automático, 4.3 cinta con aviso, 4.4 dos motores en secuencia, 4.5 ventilador, 4.6 portón con cambio de sentido, 4.7 escalera con emergencia, 4.8 tres motores con un pulsador; temporizador con 15-16 NC y 15-18 NA). Su Word se llamaba «1MB_Practica_4_Temporizadores» y no está en `originales`. Las animaciones P4.x de Automatismos son de la otra P4: **no se copian aquí**.
+- **Sin soluciones** (lo pidió el profesor: las tareas se entregan para recuperar): para la Tarea 1 solo van animaciones del tema, ninguna P4.x. Son copias de Automatismos con cuatro cambios: vuelven a `index.html#tareas` (migas «Tareas › Tarea 1»), llevan la tira «Tarea 1 · k de 8» (T3.3 · T3.5 · T3.6 · T3.7 · T3.10 · T5.2 · T5.5 · T5.9) con el botón «Siguiente» (la última: «Has llegado al final de las animaciones de la Tarea 1 · Volver a las tareas»), las cinco del Tema 3 llevan además la marca «✓ vista», y los textos que citan ejercicios dicen los números de esta P4 (`usos_temporizadores.html`: lista de casos y cajones «EN LA PRÁCTICA 4»; `puentes_inversion.html`: «Te sirve para la Práctica 4 (4.6, el portón)»). Si se vuelven a copiar de Automatismos, hay que repetir esos cambios (guion `claude/automatismos/recuperacion_tareas/tarea1.py` del proyecto «Materiales para instituto»).
+- Las ocho salen también en Animaciones («Temas 3 y 5 · animaciones para la Práctica 4 (Tarea 1)»), y la P4 en Ejercicios. Para la Tarea 2 se repiten las tarjetas del Tema 6 y del Tema 7 que ya había.
 
 ## Retoques de interfaz y distribución de la portada (29/11/2026)
 - Se probaron primero en `RecuperacionAutomatismos` (skills **make-interfaces-feel-better** y **antialgorithm**, «opción B») y el profesor pidió llevarlos **a todas las webs**: automatismos, domotica, maquinas, RecuperacionAutomatismos y provisional. Van igual en todas.

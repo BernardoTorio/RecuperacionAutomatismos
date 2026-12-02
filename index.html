@@ -148,6 +148,23 @@ details.grp summary{color:var(--ink)}
 .vis{display:inline-block;margin-left:8px;font-size:.72rem;font-weight:700;color:var(--ink);border:1.5px solid var(--green);border-radius:999px;padding:1px 7px;white-space:nowrap;vertical-align:middle}
 .ahora .ruta a.seen::after{content:"✓ vista";font-size:.68rem;font-weight:700;color:var(--muted);line-height:1.1}
 .tbback,.themebtn{height:44px}.themebtn{width:44px}
+/* ===== tareas de recuperación: fechas de entrega ===== */
+.avisot{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;background:var(--card);border:1px solid var(--line);border-left:8px solid #F2B400;border-radius:6px;padding:10px 14px;margin:0 0 16px;color:inherit;text-decoration:none}
+.avisot .lab{flex-basis:100%;color:var(--muted);font-weight:700;font-size:.8rem;letter-spacing:.08em}
+.avisot span{font-weight:700}
+.avisot span small{font-weight:400;color:var(--muted)}
+.avisot em{margin-left:auto;font-style:normal;font-weight:700;color:var(--acc)}
+.avisot:hover{border-color:#F2B400}
+.tarea{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-left:8px solid #F2B400;border-radius:6px;padding:12px 14px;margin:6px 0 12px}
+.tarea h3{margin:0 0 4px;font-size:1.2rem;line-height:1.2}
+.tarea p{margin:0 0 4px}
+.tarea .cuando{color:var(--muted);font-size:.95rem;margin:0}
+.fecha{flex:none;width:84px;text-align:center;border:2px solid var(--ink);border-radius:6px;padding:4px 2px 6px;line-height:1.1}
+.fecha small{display:block;font-size:.66rem;font-weight:700;letter-spacing:.06em;color:var(--muted)}
+.fecha b{display:block;font-size:1.9rem}
+.fecha span{font-size:.8rem}
+#sec-tareas details.grp{margin-bottom:22px}
+@media (max-width:700px){.avisot em{margin-left:0;flex-basis:100%}.fecha{width:70px}.fecha b{font-size:1.6rem}}
 /* ===== retoques de interfaz (29/11/2026): «make-interfaces-feel-better» + «antialgorithm» (opción B); igual en las cuatro webs ===== */
 /* 1 · zona de toque: los accesos de cada tema, a 44 px como el resto de los botones */
 .tema .chips a{min-height:44px}
@@ -192,8 +209,10 @@ details.grp summary:hover,details.grp summary:focus-visible{border-radius:5px}
     <div class="rail L" aria-hidden="true"><span>L</span><i></i></div>
   </div>
   <div class="ahora" id="ahora"></div>
+  <a class="avisot" href="#tareas"><span class="lab">TAREAS DE RECUPERACIÓN</span><span>Tarea 1 · Práctica 4 <small>· 16 de diciembre</small></span><span>Tarea 2 · Ejercicios 1 y 2 <small>· 21 de diciembre</small></span><em>Ver las tareas →</em></a>
   <nav class="folders" aria-label="Secciones">
     <a class="folder" href="#inicio" data-f="inicio">Por temas</a>
+    <a class="folder" href="#tareas" data-f="tareas"><span class="fico"></span>Tareas<small>Qué entregar y cuándo</small></a>
     <a class="folder" href="#temas" data-f="temas"><span class="fico"></span>Apuntes<small>Apuntes en PDF</small></a>
     <a class="folder" href="#ejercicios" data-f="ejercicios"><span class="fico"></span>Ejercicios<small>Problemas en PDF</small></a>
     <a class="folder" href="#animaciones" data-f="animaciones"><span class="fico"></span>Animaciones<small>Esquemas que se mueven</small></a>
@@ -201,6 +220,116 @@ details.grp summary:hover,details.grp summary:focus-visible{border-radius:5px}
   <section id="sec-inicio">
     <h2 class="sec">El curso, tema a tema</h2>
     <div id="temasList"></div>
+  </section>
+  <section id="sec-tareas">
+    <h2 class="sec">Tareas de recuperación · qué hay que entregar y cuándo</h2>
+  <div class="tarea">
+    <div class="fecha"><small>ENTREGA</small><b>16</b><span>diciembre</span></div>
+    <div><h3>Tarea 1 · Práctica 4</h3><p>Los esquemas <b>del 2 al 8</b> de la Práctica 4 (4.2 a 4.8), <b>en papel</b>.</p><p class="cuando">Entrega: miércoles 16 de diciembre</p></div>
+  </div>
+  <a class="pdf" href="practicas/P4_Recuperacion_Automatismos.pdf" download>
+    <div class="ico">PDF</div>
+    <div>Práctica 4: esquemas con temporizadores (Tarea 1)<small>Ocho esquemas de fuerza y mando con temporizadores, en papel: bomba de riego, paro automático, aviso de arranque, dos motores en secuencia, ventilador, portón con cambio de sentido, escalera con emergencia y tres motores con un pulsador</small></div>
+  </a>
+  <details class="grp" open>
+    <summary><span class="gt">Tarea 1 · animaciones para hacer la Práctica 4</span><span class="gn">8 animaciones</span></summary>
+    <div class="cards2">
+  <a class="card" href="realimentacion.html">
+    <div class="num">T3.3</div>
+    <div><h2>La realimentación del contactor</h2><p>La marcha y el paro con el 13-14: suelta la marcha y mira por dónde sigue pasando la corriente.</p></div>
+  </a>
+  <a class="card" href="condicionada.html">
+    <div class="num">T3.5</div>
+    <div><h2>Activación condicionada</h2><p>-KM2 solo arranca si -KM1 ya está en marcha, gracias a un NA de -KM1. Para los dos motores de la 4.4.</p></div>
+  </a>
+  <a class="card" href="enclavamiento.html">
+    <div class="num">T3.6</div>
+    <div><h2>Enclavamiento entre dos contactores</h2><p>Los 61-62 impiden que -KM1 y -KM2 entren a la vez. Para el portón de la 4.6.</p></div>
+  </a>
+  <a class="card" href="rele_auxiliar.html">
+    <div class="num">T3.7</div>
+    <div><h2>El relé auxiliar</h2><p>-KA1: una orden y muchos contactos. Para el modo emergencia de la 4.7.</p></div>
+  </a>
+  <a class="card" href="inversion_giro.html">
+    <div class="num">T3.10</div>
+    <div><h2>Inversión de giro de un motor</h2><p>Fuerza y mando del cambio de sentido: -KM2 cruza dos fases. Para el portón de la 4.6.</p></div>
+  </a>
+  <a class="card" href="cronograma_temporizadores.html">
+    <div class="num">T5.2</div>
+    <div><h2>El cronograma de los temporizadores</h2><p>A la conexión y a la desconexión: cuándo se abren y se cierran sus contactos, dibujado en directo.</p></div>
+  </a>
+  <a class="card" href="usos_temporizadores.html">
+    <div class="num">T5.5</div>
+    <div><h2>Para qué se usa un temporizador</h2><p>Cinco maneras de usarlo y qué caso necesita cada ejercicio de la Práctica 4.</p></div>
+  </a>
+  <a class="card" href="puentes_inversion.html">
+    <div class="num">T5.9</div>
+    <div><h2>Los puentes de la inversión de giro</h2><p>Dónde se cruzan las fases en la fuerza del cambio de sentido. Para el portón de la 4.6.</p></div>
+  </a>
+    </div>
+  </details>
+  <div class="tarea">
+    <div class="fecha"><small>ENTREGA</small><b>21</b><span>diciembre</span></div>
+    <div><h3>Tarea 2 · Ejercicios 1 y 2</h3><p>Los ejercicios <b>18, 19 y 20</b> de la hoja «Ejercicios 1» y el <b>test</b> de los «Ejercicios 2», hecho.</p><p class="cuando">Entrega: lunes 21 de diciembre</p></div>
+  </div>
+  <a class="pdf" href="ejercicios/T6_Ejercicios_Dimensionamiento_protecciones.pdf" download>
+    <div class="ico">PDF</div>
+    <div>Ejercicios 1 (Tema 6): haz los ejercicios 18, 19 y 20<small>18 · Motor de 22 kW: dos formas de protegerlo · 19 · Un cuadro con un motor muy pequeño · 20 · El térmico salta a menudo</small></div>
+  </a>
+  <a class="pdf" href="ejercicios/T7_Ejercicios_Conexionado_motores_trifasicos_Automatismos.pdf" download>
+    <div class="ico">PDF</div>
+    <div>Ejercicios 2 (Tema 7): haz el test<small>40 preguntas tipo test, con la hoja de respuestas de la primera página</small></div>
+  </a>
+  <details class="grp">
+    <summary><span class="gt">Tarea 2 · animaciones del Tema 6 (ejercicios 18, 19 y 20)</span><span class="gn">6 animaciones</span></summary>
+    <div class="cards2">
+  <a class="card" href="intensidad_calor.html">
+    <div class="num">T6.4</div>
+    <div><h2>La intensidad calienta los cables</h2><p>Qué es la intensidad, por qué calienta los cables, por qué ayuda subir la tensión y el pico de arranque del motor.</p></div>
+  </a>
+  <a class="card" href="regla_ib_in_iz.html">
+    <div class="num">T6.5</div>
+    <div><h2>La regla de oro: IB ≤ In ≤ Iz</h2><p>Para comprobar una línea: si no se cumple, qué subir o bajar, el calibre o la sección del cable. Con reto.</p></div>
+  </a>
+  <a class="card" href="curvas_disparo.html">
+    <div class="num">T6.6</div>
+    <div><h2>Las curvas de disparo</h2><p>Pasar la curva a amperios según el calibre y usarla en los problemas: zonas, tiempos y si el motor arranca.</p></div>
+  </a>
+  <a class="card" href="arranque_curvas.html">
+    <div class="num">T6.7</div>
+    <div><h2>El arranque de los motores sobre las curvas</h2><p>Varias curvas a la vez y hasta cuatro motores con su pico: el escalón de cada motor dice si arranca o no.</p></div>
+  </a>
+  <a class="card" href="proteger_motor.html">
+    <div class="num">T6.8</div>
+    <div><h2>Dos formas de proteger un motor</h2><p>Magnetotérmico + térmico o guardamotor: qué salta con una sobrecarga, un cortocircuito o el arranque. La ruleta del térmico. Apartados 6.8 y 6.9.</p></div>
+  </a>
+  <a class="card" href="cuadro_motores.html">
+    <div class="num">T6.10</div>
+    <div><h2>Un cuadro con varios motores</h2><p>Leer la placa (estrella o triángulo), la línea general y la selectividad, las pinzas en las tres fases y la falta de una fase.</p></div>
+  </a>
+    </div>
+  </details>
+  <details class="grp">
+    <summary><span class="gt">Tarea 2 · animaciones del Tema 7 (test de los Ejercicios 2)</span><span class="gn">4 animaciones</span></summary>
+    <div class="cards2">
+  <a class="card" href="caja_bornes.html">
+    <div class="num">T7.2</div>
+    <div><h2>La caja de bornes por dentro</h2><p>Un motor con la caja de bornes abierta: de qué bobinado sale cada tornillo, cómo quedan las pletinas en estrella y en triángulo y qué pasa al dar tensión.</p></div>
+  </a>
+  <a class="card" href="motor_red.html">
+    <div class="num">T7.7</div>
+    <div><h2>Estrella o triángulo: el motor y la red</h2><p>Elige la red y el motor, pon las pletinas en estrella o en triángulo y mira cuántos voltios recibe cada bobinado: bien conectado, sin fuerza o se quema.</p></div>
+  </a>
+  <a class="card" href="estrella_triangulo.html">
+    <div class="num">T7.12</div>
+    <div><h2>Arranque estrella-triángulo</h2><p>La fuerza y el mando juntos: -S2 arranca en estrella y -KT1 lo pasa solo a triángulo. Con la gráfica de la corriente y la red del taller o la de una fábrica.</p></div>
+  </a>
+  <a class="card" href="cuadro_estrella_triangulo.html">
+    <div class="num">P6.3</div>
+    <div><h2>El cuadro del estrella-triángulo</h2><p>El arranque de la Práctica 6 montado en un cuadro que se puede girar: los contactores, el bornero y los seis cables del motor, en estrella y en triángulo.</p></div>
+  </a>
+    </div>
+  </details>
   </section>
   <section id="sec-temas">
     <h2 class="sec">Temas · apuntes para descargar</h2>
@@ -219,6 +348,10 @@ details.grp summary:hover,details.grp summary:focus-visible{border-radius:5px}
   </section>
   <section id="sec-ejercicios">
     <h2 class="sec">Ejercicios · para descargar</h2>
+  <a class="pdf" href="practicas/P4_Recuperacion_Automatismos.pdf" download>
+    <div class="ico">PDF</div>
+    <div>Práctica 4: esquemas con temporizadores (Tarea 1)<small>Ocho esquemas de fuerza y mando con temporizadores, en papel: bomba de riego, paro automático, aviso de arranque, dos motores en secuencia, ventilador, portón con cambio de sentido, escalera con emergencia y tres motores con un pulsador</small></div>
+  </a>
   <a class="pdf" href="ejercicios/T6_Ejercicios_Dimensionamiento_protecciones.pdf" download>
     <div class="ico">PDF</div>
     <div>Tema 6 · Ejercicios 1: dimensionamiento de protecciones<small>20 ejercicios con las placas de los motores: de menos a más, leer curvas y tipo examen · tablas y curvas al final</small></div>
@@ -301,6 +434,43 @@ details.grp summary:hover,details.grp summary:focus-visible{border-radius:5px}
   </section>
   <section id="sec-animaciones">
     <h2 class="sec">Animaciones · toca una parte para ver sus animaciones</h2>
+  <details class="grp">
+    <summary><span class="gt">Temas 3 y 5 · animaciones para la Práctica 4 (Tarea 1)</span><span class="gn">8 animaciones</span></summary>
+    <div class="cards2">
+  <a class="card" href="realimentacion.html">
+    <div class="num">T3.3</div>
+    <div><h2>La realimentación del contactor</h2><p>La marcha y el paro con el 13-14: suelta la marcha y mira por dónde sigue pasando la corriente.</p></div>
+  </a>
+  <a class="card" href="condicionada.html">
+    <div class="num">T3.5</div>
+    <div><h2>Activación condicionada</h2><p>-KM2 solo arranca si -KM1 ya está en marcha, gracias a un NA de -KM1. Para los dos motores de la 4.4.</p></div>
+  </a>
+  <a class="card" href="enclavamiento.html">
+    <div class="num">T3.6</div>
+    <div><h2>Enclavamiento entre dos contactores</h2><p>Los 61-62 impiden que -KM1 y -KM2 entren a la vez. Para el portón de la 4.6.</p></div>
+  </a>
+  <a class="card" href="rele_auxiliar.html">
+    <div class="num">T3.7</div>
+    <div><h2>El relé auxiliar</h2><p>-KA1: una orden y muchos contactos. Para el modo emergencia de la 4.7.</p></div>
+  </a>
+  <a class="card" href="inversion_giro.html">
+    <div class="num">T3.10</div>
+    <div><h2>Inversión de giro de un motor</h2><p>Fuerza y mando del cambio de sentido: -KM2 cruza dos fases. Para el portón de la 4.6.</p></div>
+  </a>
+  <a class="card" href="cronograma_temporizadores.html">
+    <div class="num">T5.2</div>
+    <div><h2>El cronograma de los temporizadores</h2><p>A la conexión y a la desconexión: cuándo se abren y se cierran sus contactos, dibujado en directo.</p></div>
+  </a>
+  <a class="card" href="usos_temporizadores.html">
+    <div class="num">T5.5</div>
+    <div><h2>Para qué se usa un temporizador</h2><p>Cinco maneras de usarlo y qué caso necesita cada ejercicio de la Práctica 4.</p></div>
+  </a>
+  <a class="card" href="puentes_inversion.html">
+    <div class="num">T5.9</div>
+    <div><h2>Los puentes de la inversión de giro</h2><p>Dónde se cruzan las fases en la fuerza del cambio de sentido. Para el portón de la 4.6.</p></div>
+  </a>
+    </div>
+  </details>
   <details class="grp">
     <summary><span class="gt">Tema 6 · Dimensionamiento de protecciones · teoría</span><span class="gn">6 animaciones</span></summary>
     <div class="cards2">
@@ -397,7 +567,7 @@ details.grp summary:hover,details.grp summary:focus-visible{border-radius:5px}
   paint();
 })();</script>
 <script>(function(){
-  var N = {"inicio": "Por temas", "temas": "Apuntes", "ejercicios": "Ejercicios", "animaciones": "Animaciones"};
+  var N = {"inicio": "Por temas", "tareas": "Tareas", "temas": "Apuntes", "ejercicios": "Ejercicios", "animaciones": "Animaciones"};
   function upd(){ var f = (location.hash || '#inicio').slice(1); if (!N[f]) f = 'inicio';
     document.getElementById('crumbLast').textContent = N[f]; }
   window.addEventListener('hashchange', upd);
