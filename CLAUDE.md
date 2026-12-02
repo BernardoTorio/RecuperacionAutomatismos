@@ -17,7 +17,7 @@ ejercicios/                 T6_Ejercicios_Dimensionamiento_protecciones.pdf (Eje
                             T8_Ejercicios_Resolucion_averias_Automatismos.pdf (Ejercicios 3: 15 ejercicios sueltos, 60 preguntas tipo test)
 practicas/                  P6_Automatismos.pdf (Práctica 6 · Arranque estrella-triángulo; sale como «chip» del Tema 7 y en #ejercicios)
                             P4_Recuperacion_Automatismos.pdf (Práctica 4 de recuperación · Tarea 1; NO es la P4 de Automatismos)
-intensidad_calor.html … cuadro_motores.html    las seis animaciones del Tema 6, copiadas tal cual de Automatismos (vuelven a #ejercicios)
+intensidad_calor.html … linea_motor.html       las siete animaciones del Tema 6 (T6.4 … T6.12), copiadas tal cual de Automatismos (vuelven a #ejercicios)
 caja_bornes.html            T7.2  La caja de bornes por dentro · animación isométrica  (vuelve a #animaciones)
 motor_red.html              T7.7  Estrella o triángulo: el motor y la red  (vuelve a #animaciones)
 estrella_triangulo.html     T7.12 Arranque estrella-triángulo              (vuelve a #animaciones)
